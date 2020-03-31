@@ -4,6 +4,7 @@
 * [[The Team]]
 * [[Schedule]]
 * [[Feedback]]
+* [[General Information]]
 
 
 * Design
