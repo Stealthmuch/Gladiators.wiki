@@ -20,4 +20,4 @@
      * [[Weapons]]
      * [[User Interface]]
      * [[Levels]]
-     * [[Levels]]
+     * [[Classes]]
