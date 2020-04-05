@@ -3,3 +3,7 @@ Players will have a shield that can withstand a certain number of hits before br
 
 ### Sword
 Swords will have a fast attack, with a small range and do small amount of damage. 
+
+### Spear
+
+### Battle-Axe
