@@ -7,3 +7,6 @@
 ### Knight
 
 ### Viking
+
+### Gladiator
+
