@@ -7,7 +7,7 @@
 * [[General Information]]
 
 
-* Design
+* [[Design]]
   * [[Platform]]
   * [[Brand identity and intended audience]]
   * [[Level Design]]
