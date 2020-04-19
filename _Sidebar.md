@@ -19,5 +19,5 @@
      * [[Player Mechanics]]
      * [[Weapons]]
      * [[User Interface]]
-     * [[Levels]]
+     * [[Arenas]]
      * [[Classes]]
