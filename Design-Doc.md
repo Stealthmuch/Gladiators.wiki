@@ -20,9 +20,19 @@ Attacking other players with weapons, blocking other players attacks, picking up
 Defeat enemies and do more damage than the enemies have done to you so that in the end you have the top score.
 
 ## Components:
+The arena itself, which will be surrounded by walls.
+Weapons which have different hit boxes and damages.
+Obstacles which will get in the way or be used to help escape enemies.
+Hazardous part of the arena, possibly changing throughout the game.
 
 
 ## Controls:
+Quick attack
+Heavy/Special attack
+Throw
+Dodge
+Block
+Movement
 
 ## User Experience:
 
