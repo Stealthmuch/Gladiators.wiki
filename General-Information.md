@@ -1,4 +1,5 @@
 No jumping.
-Simple melee system left click attack right click something.
-Dodging.
-A shield to block with as an option.
+Quick attack, Special attack, Block and Dash/dodge.
+Throw will be done by holding the quick attack button then letting go.
+
+
